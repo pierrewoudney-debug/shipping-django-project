@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Dashboard</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card text-center bg-primary text-white">
+<div class="card-body">
+
+<h3>{{ total_packages }}</h3>
+
+<p>Total Packages</p>
+
+</div>
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card text-center bg-warning">
+<div class="card-body">
+
+<h3>{{ en_route }}</h3>
+
+<p>En Route</p>
+
+</div>
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card text-center bg-success text-white">
+<div class="card-body">
+
+<h3>{{ delivered }}</h3>
+
+<p>Delivered</p>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

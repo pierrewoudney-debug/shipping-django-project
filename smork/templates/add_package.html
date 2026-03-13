@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Add Package</h2>
+
+<form method="POST" class="card p-4 shadow">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button class="btn btn-success" type="submit">Save Package</button>
+
+<a class="btn btn-secondary" href="/packages/">Back</a>
+
+</form>
+
+{% endblock %}

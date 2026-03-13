@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Packages</h2>
+
+<form method="GET" class="mb-3 d-flex">
+
+<input class="form-control me-2" type="text" name="q" placeholder="Search client">
+
+<button class="btn btn-dark" type="submit">Search</button>
+
+</form>
+
+<table class="table table-striped">
+
+<tr>
+<th>Client</th>
+<th>Phone</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+
+{% if packages %}
+
+{% for package in packages %}
+
+<tr>
+
+<td>{{ package.client_name }}</td>
+<td>{{ package.phone }}</td>
+<td>{{ package.status }}</td>
+
+<td>
+
+<a class="btn btn-primary btn-sm" href="/edit/{{package.id}}">Edit</a>
+
+<a class="btn btn-danger btn-sm" href="/delete/{{package.id}}">Delete</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+{% else %}
+
+<tr>
+<td colspan="4">No packages found</td>
+</tr>
+
+{% endif %}
+
+</table>
+
+{% endblock %}
